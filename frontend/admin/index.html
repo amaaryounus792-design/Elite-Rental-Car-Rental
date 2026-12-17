@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login — Elite Rental</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body" style="display:flex;align-items:center;min-height:100vh;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-lg rounded-4 p-4">
+          <h3 class="fw-bold mb-1 text-center">Admin Panel</h3>
+          <p class="text-muted text-center mb-4">Elite Rental Car Rental</p>
+          <div id="adminAlert"></div>
+          <form id="adminLoginForm">
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Username</label>
+              <input type="text" id="adminUser" class="form-control form-control-lg" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Password</label>
+              <input type="password" id="adminPass" class="form-control form-control-lg" required>
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-warning btn-lg text-dark fw-semibold">Sign In</button>
+            </div>
+          </form>
+          <div class="text-center mt-3 small">
+            <a href="../index.html" class="text-decoration-none">← Back to Website</a>
+          </div>
+          <hr class="my-3">
+          <div class="text-center small text-muted">
+            Default: <code>admin</code> / <code>admin123</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

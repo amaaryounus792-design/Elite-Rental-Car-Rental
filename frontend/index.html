@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Rental Car Rental — Drive Your Dreams, Rent with Confidence</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark elite-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <svg class="elite-logo me-2" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f5b301"/><stop offset="100%" stop-color="#e07b00"/>
+            </linearGradient>
+          </defs>
+          <path d="M8 40 L14 24 H50 L56 40 Z" fill="url(#lg)"/>
+          <circle cx="20" cy="46" r="6" fill="#1a1a2e" stroke="#f5b301" stroke-width="2"/>
+          <circle cx="44" cy="46" r="6" fill="#1a1a2e" stroke="#f5b301" stroke-width="2"/>
+        </svg>
+        <span>Elite <small class="text-warning">Rental</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="cars.html">All Cars</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item" id="navBookings" style="display:none"><a class="nav-link" href="my-bookings.html">My Bookings</a></li>
+          <li class="nav-item" id="navLogin"><a class="nav-link btn btn-outline-warning btn-sm ms-lg-2" href="login.html">Login</a></li>
+          <li class="nav-item" id="navRegister"><a class="nav-link btn btn-warning btn-sm ms-lg-2 text-dark fw-semibold" href="register.html">Register</a></li>
+          <li class="nav-item" id="navLogout" style="display:none">
+            <a class="nav-link" href="#" id="logoutLink">Logout</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="badge bg-warning text-dark mb-3">Drive Your Dreams, Rent with Confidence</span>
+          <h1 class="display-3 fw-bold text-white">Find Your Perfect <span class="text-warning">Rental Car</span></h1>
+          <p class="lead text-light mb-4">Premium cars. Transparent pricing. Instant booking. Experience luxury on every mile with Elite Rental.</p>
+          <a href="cars.html" class="btn btn-warning btn-lg text-dark fw-semibold me-2">Explore Cars</a>
+          <a href="register.html" class="btn btn-outline-light btn-lg">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Search form -->
+      <div class="search-card card border-0 shadow-lg mt-5">
+        <div class="card-body p-4">
+          <form id="homeSearchForm" class="row g-3 align-items-end">
+            <div class="col-md-4">
+              <label class="form-label fw-semibold">Brand or Model</label>
+              <input type="text" id="homeSearchQ" class="form-control" placeholder="e.g. Toyota, Civic">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label fw-semibold">Pickup Date</label>
+              <input type="date" id="homePickup" class="form-control">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label fw-semibold">Return Date</label>
+              <input type="date" id="homeReturn" class="form-control">
+            </div>
+            <div class="col-md-2 d-grid">
+              <button type="submit" class="btn btn-dark fw-semibold">Search</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED CARS -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Featured Cars</h2>
+        <p class="text-muted">Hand-picked favorites from our premium fleet.</p>
+      </div>
+      <div class="row g-4" id="featuredCars"></div>
+      <div class="text-center mt-4">
+        <a href="cars.html" class="btn btn-outline-dark">View All Cars →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Why Choose Elite Rental</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card h-100 p-4 bg-white rounded-4 shadow-sm">
+            <div class="feature-icon mb-3">🚗</div>
+            <h5 class="fw-bold">Premium Fleet</h5>
+            <p class="text-muted mb-0">Wide selection of well-maintained luxury, family, and economy cars.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card h-100 p-4 bg-white rounded-4 shadow-sm">
+            <div class="feature-icon mb-3">💰</div>
+            <h5 class="fw-bold">Transparent Pricing</h5>
+            <p class="text-muted mb-0">No hidden charges. You see exactly what you pay before confirming.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card h-100 p-4 bg-white rounded-4 shadow-sm">
+            <div class="feature-icon mb-3">🛡️</div>
+            <h5 class="fw-bold">Secure Booking</h5>
+            <p class="text-muted mb-0">Data encrypted, passwords hashed, and bookings protected end-to-end.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Services</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-3 col-sm-6">
+          <div class="service-card text-center p-4 rounded-4 bg-white shadow-sm h-100">
+            <div class="service-icon">🗓️</div>
+            <h6 class="fw-bold mt-3">Flexible Rentals</h6>
+            <p class="text-muted small mb-0">Daily, weekly, and monthly plans.</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="service-card text-center p-4 rounded-4 bg-white shadow-sm h-100">
+            <div class="service-icon">📍</div>
+            <h6 class="fw-bold mt-3">Pickup & Return</h6>
+            <p class="text-muted small mb-0">Multiple locations for your convenience.</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="service-card text-center p-4 rounded-4 bg-white shadow-sm h-100">
+            <div class="service-icon">👨‍💼</div>
+            <h6 class="fw-bold mt-3">Professional Support</h6>
+            <p class="text-muted small mb-0">Round-the-clock customer assistance.</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="service-card text-center p-4 rounded-4 bg-white shadow-sm h-100">
+            <div class="service-icon">🛠️</div>
+            <h6 class="fw-bold mt-3">Maintained Cars</h6>
+            <p class="text-muted small mb-0">Every vehicle serviced before rental.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">What Our Customers Say</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4">
+            <div class="card-body p-4">
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="mb-3">"Smooth booking process and the car was spotless. Will definitely rent again."</p>
+              <div class="fw-bold">Ahmed Khan</div>
+              <div class="text-muted small">Business Traveler</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4">
+            <div class="card-body p-4">
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="mb-3">"Best rental service I've used. Transparent pricing and great customer support."</p>
+              <div class="fw-bold">Sara Malik</div>
+              <div class="text-muted small">Family Vacationer</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4">
+            <div class="card-body p-4">
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="mb-3">"Booked a BMW for a weekend trip. The experience was premium from start to finish."</p>
+              <div class="fw-bold">Usman Ali</div>
+              <div class="text-muted small">Weekend Explorer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold text-white mb-3">Ready to Hit the Road?</h2>
+      <p class="text-light mb-4">Sign up in seconds and book your perfect car today.</p>
+      <a href="register.html" class="btn btn-warning btn-lg text-dark fw-semibold">Create Account</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="elite-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5 class="text-warning fw-bold">Elite Rental</h5>
+          <p class="text-light small mb-0">Drive Your Dreams, Rent with Confidence. Premium cars, transparent pricing, and reliable service across the city.</p>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="text-white fw-semibold">Company</h6>
+          <ul class="list-unstyled small">
+            <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+            <li><a href="cars.html" class="text-light text-decoration-none">Cars</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="text-white fw-semibold">Account</h6>
+          <ul class="list-unstyled small">
+            <li><a href="login.html" class="text-light text-decoration-none">Login</a></li>
+            <li><a href="register.html" class="text-light text-decoration-none">Register</a></li>
+            <li><a href="my-bookings.html" class="text-light text-decoration-none">My Bookings</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="text-white fw-semibold">Contact</h6>
+          <p class="text-light small mb-1">📍 123 Main Boulevard, Lahore, Pakistan</p>
+          <p class="text-light small mb-1">📞 +92 300 1234567</p>
+          <p class="text-light small mb-0">✉️ support@eliterental.pk</p>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4">
+      <div class="text-center text-light small">© 2024 Elite Rental Car Rental. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cars.js"></script>
+</body>
+</html>

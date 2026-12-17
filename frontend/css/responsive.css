@@ -1,0 +1,18 @@
+@media (max-width: 991px) {
+  .hero-section { padding: 70px 0 60px; }
+  .hero-section h1 { font-size: 2.2rem; }
+  .search-card { margin-top: 2rem; }
+  .detail-image { height: 280px; }
+}
+
+@media (max-width: 767px) {
+  .hero-section { padding: 50px 0 40px; }
+  .hero-section h1 { font-size: 1.8rem; }
+  .car-card .car-img { height: 160px; }
+  .sticky-lg-top { position: static !important; }
+}
+
+@media (max-width: 575px) {
+  .elite-navbar .nav-link { padding: 0.5rem 0.75rem; }
+  .car-card .car-img { height: 150px; }
+}

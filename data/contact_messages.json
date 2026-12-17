@@ -1,0 +1,18 @@
+[
+  {
+    "id": "MSG-3001",
+    "name": "Bilal Ahmed",
+    "email": "bilal@example.com",
+    "subject": "Group booking inquiry",
+    "message": "Hi, I need to rent 3 SUVs for a corporate event next month. Can you share bulk pricing?",
+    "createdAt": "2024-05-15"
+  },
+  {
+    "id": "MSG-3002",
+    "name": "Ayesha Tariq",
+    "email": "ayesha@example.com",
+    "subject": "Long-term rental options",
+    "message": "Do you offer monthly rental plans for a family sedan? Please let me know the terms.",
+    "createdAt": "2024-05-20"
+  }
+]

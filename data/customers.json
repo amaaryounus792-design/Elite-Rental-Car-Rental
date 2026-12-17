@@ -1,0 +1,52 @@
+[
+  {
+    "active": true,
+    "createdAt": "2024-01-15",
+    "email": "ahmed@example.com",
+    "fullName": "Ahmed Khan",
+    "id": "CUS-1001",
+    "passwordHash": "PLACEHOLDER",
+    "phone": "+92 300 1112233",
+    "salt": "d1e2f3a4b5c60718293a4b5c6d7e8f01"
+  },
+  {
+    "active": true,
+    "createdAt": "2024-02-03",
+    "email": "sara@example.com",
+    "fullName": "Sara Malik",
+    "id": "CUS-1002",
+    "passwordHash": "PLACEHOLDER",
+    "phone": "+92 301 4445566",
+    "salt": "d2e3f4a5b6c708192a3b4c5d6e7f8a02"
+  },
+  {
+    "active": true,
+    "createdAt": "2024-03-21",
+    "email": "usman@example.com",
+    "fullName": "Usman Ali",
+    "id": "CUS-1003",
+    "passwordHash": "PLACEHOLDER",
+    "phone": "+92 302 7778899",
+    "salt": "d3e4f5a6b7c8091a2b3c4d5e6f7a8b03"
+  },
+  {
+    "active": false,
+    "createdAt": "2026-12-17",
+    "email": "ammar@gmail.com",
+    "fullName": "Ammar Sagar",
+    "id": "CUS-469638-2412",
+    "passwordHash": "37fc1bea1b93e131d92df397b01d76fe2bc143b43f6031ccfd442701fb62477d",
+    "phone": "0333848328",
+    "salt": "ba0037fb7730a00328869141e072b06a"
+  },
+  {
+    "active": true,
+    "createdAt": "2026-12-17",
+    "email": "usman@gmail.com",
+    "fullName": "Ammar Sagar",
+    "id": "CUS-735007-9442",
+    "passwordHash": "9ada60c45c6b37bb8bb096fca0fe74e434634ff479eec1ede2e938d7e9764b5c",
+    "phone": "032378889",
+    "salt": "c9a55025dc7bdaa266b00554e4e7c308"
+  }
+]

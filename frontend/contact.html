@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Elite Rental</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark elite-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span>Elite <small class="text-warning">Rental</small></span></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="cars.html">All Cars</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+          <li class="nav-item" id="navBookings" style="display:none"><a class="nav-link" href="my-bookings.html">My Bookings</a></li>
+          <li class="nav-item" id="navLogin"><a class="nav-link btn btn-outline-warning btn-sm ms-lg-2" href="login.html">Login</a></li>
+          <li class="nav-item" id="navRegister"><a class="nav-link btn btn-warning btn-sm ms-lg-2 text-dark fw-semibold" href="register.html">Register</a></li>
+          <li class="nav-item" id="navLogout" style="display:none"><a class="nav-link" href="#" id="logoutLink">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header py-5 text-white">
+    <div class="container">
+      <h1 class="fw-bold mb-2">Contact Us</h1>
+      <p class="mb-0 text-light">We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-sm rounded-4 p-4">
+            <h5 class="fw-bold mb-3">Send a Message</h5>
+            <div id="contactAlert"></div>
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Your Name</label>
+                  <input type="text" id="cName" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Email</label>
+                  <input type="email" id="cEmail" class="form-control" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label fw-semibold">Subject</label>
+                  <input type="text" id="cSubject" class="form-control" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label fw-semibold">Message</label>
+                  <textarea id="cMessage" rows="5" class="form-control" required></textarea>
+                </div>
+              </div>
+              <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-warning text-dark fw-semibold">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card border-0 shadow-sm rounded-4 p-4 bg-light h-100">
+            <h5 class="fw-bold mb-3">Get in Touch</h5>
+            <p><strong>📍 Address</strong><br>123 Main Boulevard, Lahore, Pakistan</p>
+            <p><strong>📞 Phone</strong><br>+92 300 1234567</p>
+            <p><strong>✉️ Email</strong><br>support@eliterental.pk</p>
+            <p class="mb-0"><strong>🕒 Hours</strong><br>Mon–Sat: 8:00 AM – 9:00 PM<br>Sunday: 10:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="elite-footer py-4">
+    <div class="container text-center text-light small">© 2024 Elite Rental Car Rental. All rights reserved.</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
